@@ -1,0 +1,2 @@
+cases_qz/rpa_Si_QZ-RPA_k6x6x6 pr3
+cases_qz/rpa_MgO_QZ-RPA_k6x6x6 pr3

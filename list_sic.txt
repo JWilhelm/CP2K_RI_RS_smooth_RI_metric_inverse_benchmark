@@ -1,0 +1,4 @@
+cases/rpa_SiC_cc-pVTZ-GTH-HF_k6x6x6 master
+cases/rpa_SiC_cc-pVTZ-GTH-HF_k6x6x6 pr
+cases/rpa_SiC_cc-pVTZ-GTH-HF_k6x6x6_repeat master
+cases/rpa_SiC_cc-pVTZ-GTH-HF_k6x6x6_repeat pr

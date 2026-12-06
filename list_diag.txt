@@ -1,0 +1,3 @@
+cases/diag_SiC_pbe_base master
+cases/diag_SiC_pbe_cutoff1600 master
+cases/diag_SiC_pbe_eigval1e-8 master

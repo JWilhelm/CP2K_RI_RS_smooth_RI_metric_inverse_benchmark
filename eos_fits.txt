@@ -1,0 +1,11 @@
+crystal  setting    binary  points fit rms meV     a0 A
+BN       default    master       9        3.95   3.6381
+BN       default    pr           9        0.94   3.6239
+BN       default    pr3          9        1.95   3.6273
+BN       ref8       pr3          9     4831.64   3.6950 (minimum at the edge of the scan)
+Si       default    master       9        7.10   5.4459
+Si       default    pr           9        1.07   5.4333
+Si       default    pr3          9        0.09   5.4197
+Si       ref8       pr3          9       13.21   5.5500 (minimum at the edge of the scan)
+Si       ri4        pr3          9        0.15   5.4196
+Si       ri5        pr3          9        0.06   5.4202

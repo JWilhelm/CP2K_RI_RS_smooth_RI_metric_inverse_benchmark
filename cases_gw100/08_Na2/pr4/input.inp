@@ -1,0 +1,79 @@
+&GLOBAL
+  PRINT_LEVEL MEDIUM
+  RUN_TYPE ENERGY
+  PROJECT gw100_08_Na2
+&END GLOBAL
+&FORCE_EVAL
+  METHOD QUICKSTEP
+  &DFT
+    BASIS_SET_FILE_NAME /scratch/hpc-prf-metdyn/eprop2d1_Jan/53_benchmark_RI_opt/144_Figure1_complete_initial_metdyn/assets/BASIS_GTH_MOLOPT_AUG_for_excited_states.fixed
+    POTENTIAL_FILE_NAME /scratch/hpc-prf-metdyn/eprop2d1_Jan/53_benchmark_RI_opt/129_GW100_Si293_AO_frontier_optimization_coopfst/assets/GTH_POTENTIALS
+    &MGRID
+      CUTOFF 600
+      NGRIDS 5
+      REL_CUTOFF 60
+    &END MGRID
+    &POISSON
+      PERIODIC NONE
+      POISSON_SOLVER MULTIPOLE
+    &END POISSON
+    &QS
+      METHOD GPW
+      EPS_DEFAULT 1.0E-12
+      EPS_PGF_ORB 1.0E-12
+    &END QS
+    &SCF
+      ADDED_MOS -1
+      EPS_SCF 1.0E-7
+      MAX_SCF 200
+      SCF_GUESS ATOMIC
+      &MIXING
+        METHOD BROYDEN_MIXING
+        ALPHA 0.2
+        NBROYDEN 8
+      &END MIXING
+    &END SCF
+    &XC
+      &XC_FUNCTIONAL PBE
+      &END XC_FUNCTIONAL
+    &END XC
+  &END DFT
+  &PROPERTIES
+    &BANDSTRUCTURE
+      &GW
+        NUM_TIME_FREQ_POINTS 30
+        EPS_FILTER 1.0E-7
+        &AUTO_RI
+          RI_AO_RATIO 4
+        &END AUTO_RI
+        &RI_RS
+          &GRID_OPTIMIZATION
+            RS_AO_RATIO 7
+          &END GRID_OPTIMIZATION
+        &END RI_RS
+        &PRINT
+          &RESTART OFF
+          &END RESTART
+        &END PRINT
+      &END GW
+    &END BANDSTRUCTURE
+  &END PROPERTIES
+  &SUBSYS
+    &CELL
+      ABC 20 20 20
+      PERIODIC NONE
+    &END CELL
+    &COORD
+      Na 0.0000 0.0000 0.0000
+      Na 0.0000 0.0000 3.0789
+    &END COORD
+    &KIND Na
+      BASIS_SET aug-SZV-MOLOPT-GTH-tier-2
+      POTENTIAL GTH-PBE
+    &END KIND
+    &TOPOLOGY
+      &CENTER_COORDINATES
+      &END CENTER_COORDINATES
+    &END TOPOLOGY
+  &END SUBSYS
+&END FORCE_EVAL

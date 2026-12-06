@@ -1,0 +1,4 @@
+cases/gw_BN_cubic_aug-SZ2_reg1e-6_tik1e-4 pr3
+cases/gw_BN_cubic_aug-SZ2_reg1e-4_tik1e-6 pr3
+cases/gw_BN_cubic_aug-SZ2_reg1e-5_tik1e-5 pr3
+cases/gw_BN_cubic_aug-SZ2_reg1e-6_tik1e-6 master

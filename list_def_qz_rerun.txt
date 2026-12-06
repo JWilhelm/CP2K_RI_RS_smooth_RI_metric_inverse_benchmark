@@ -1,0 +1,5 @@
+cases/rpa_Si_cc-pVQZ-GTH-HF_k6x6x6_ri3_a5.31 pr3
+cases/rpa_Si_cc-pVQZ-GTH-HF_k6x6x6_ri3_a5.34 pr3
+cases/rpa_Si_cc-pVQZ-GTH-HF_k6x6x6_ri3_a5.37 pr3
+cases/rpa_Si_cc-pVQZ-GTH-HF_k6x6x6_ri3_a5.40 pr3
+cases/rpa_Si_cc-pVQZ-GTH-HF_k6x6x6_ri3_a5.43 pr3

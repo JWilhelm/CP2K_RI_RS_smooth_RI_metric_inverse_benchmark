@@ -1,0 +1,1 @@
+/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0192_pr_s1_smooth_metric_inverse/cases_qz/rpa_Si_QZ-RPA_k6x6x6_a5.520 master rc=0 wall=280 s nodes=1 job=35646779 node=n2cn1101
